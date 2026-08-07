@@ -62,7 +62,7 @@ cd script
 pkg install git -y
 ```
 ```bash
-git clone https://github.com/flowTech-x/unlock-tool.git
+git clone https://github.com/alone-monster/unlock-tool.git
 ```
 ```bash
 cd unlock-tool
@@ -238,4 +238,12 @@ Report issues via GitHub
 
 📌 Maintained by
 
-flowTech-x
+Alone Monster
+
+Quick Contact via Telegram:
+t.me/alonemonstercoding • Channel
+t.me/AloneMonster_Robot • Profile
+
+
+Contact info: https://alone-monster.github.io/support/
+
