@@ -1,2 +1,2 @@
-token1
-token2
+Paste your 1st token here
+Paste your 2nd token here
