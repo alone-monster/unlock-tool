@@ -241,8 +241,8 @@ Report issues via GitHub
 Alone Monster
 
 Quick Contact via Telegram:
-t.me/alonemonstercoding • Channel
-t.me/AloneMonster_Robot • Profile
+https://t.me/alonemonstercoding • Channel
+https://t.me/AloneMonster_Robot • Profile
 
 
 Contact info: https://alone-monster.github.io/support/
